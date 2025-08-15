@@ -1,0 +1,73 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,94.77
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,97.71
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,93.53
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,86.66
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,91.68
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,92.12
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.55
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.52
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.44
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,89.32
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.82
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.12
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,92.15
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,96.21
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,88.53
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,84.75
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,85.91
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,85.67
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,96.45
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,98.87
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,96.52
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,90.69
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,95.93
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,95.45
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.71
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.94
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.23
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,92.08
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.38
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.7
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,95.02
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,98.15
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,94.19
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,90.03
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,93.78
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,92.1
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,93.31
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,96.75
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,91.28
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,83.94
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,88.54
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,89.24
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.43
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,99.24
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,97.93
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,88.07
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.49
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2022,98.69
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,89.49
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,94.37
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,83.59
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,80.1
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,78.86
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_ISV_IFEM,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2022,79.24
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,92.77
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,91.19
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.19
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.74
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,87.65
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,85.18
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2019,95.86
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,None,PT,2025-03-15T00:00:00,2019,95.57
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.95
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,99.29
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,93.79
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,93.43
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2019,90.69
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,None,PT,2025-03-15T00:00:00,2019,88.12
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,97.82
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.46
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,82.18
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_ISV_IFEM_19ICLS,384,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,77.84

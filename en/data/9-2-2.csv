@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,5.37
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,8.02
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,5.0
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,9.12
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,6.91
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_MANF,384,ISIC4_C,PT,2025-02-27T00:00:00,2022,9.58
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_MANF_19ICLS,384,ISIC4_C,PT,2025-02-27T00:00:00,2019,5.59
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_MANF_19ICLS,384,ISIC4_C,PT,2025-02-27T00:00:00,2019,7.31

@@ -1,0 +1,25 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,22.76
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,17.51
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,25.76
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,34.83
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,21.92
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,None,Y15T24,PT,2025-03-15T00:00:00,2022,18.83
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,28.2
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,24.45
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,36.05
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,44.16
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,31.46
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,F,Y15T24,PT,2025-03-15T00:00:00,2022,24.57
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,16.67
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,10.1
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,13.64
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,25.36
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,11.88
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Living Standards Measurement Survey,SL_TLF_NEET,384,M,Y15T24,PT,2025-03-15T00:00:00,2022,12.86
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,None,Y15T24,PT,2025-03-15T00:00:00,2019,36.0
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,None,Y15T24,PT,2025-03-15T00:00:00,2019,26.6
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,F,Y15T24,PT,2025-03-15T00:00:00,2019,46.45
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,F,Y15T24,PT,2025-03-15T00:00:00,2019,36.28
+2016,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,M,Y15T24,PT,2025-03-15T00:00:00,2019,23.69
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on the Employment Situation,SL_TLF_NEET_19ICLS,384,M,Y15T24,PT,2025-03-15T00:00:00,2019,16.41

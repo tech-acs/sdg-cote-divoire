@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,Ministere de l’Environnement et du Developpement Durable,SG_SCP_CNTRY,384,None,NUMBER,2025-03-21T00:00:00,2019,1
+2019,A,0,Ministere de l’Environnement et du Developpement Durable,SG_SCP_POLINS,384,POL_ECONFIS,NUMBER,2025-03-21T00:00:00,2019,1
+2019,A,0,Ministere de l’Environnement et du Developpement Durable,SG_SCP_POLINS,384,POL_MACRO,NUMBER,2025-03-21T00:00:00,2019,1
+2019,A,0,Ministere de l’Environnement et du Developpement Durable,SG_SCP_POLINS,384,POL_VOLSRG,NUMBER,2025-03-21T00:00:00,2019,2
+2019,A,0,Ministere de l’Environnement et du Developpement Durable,SG_SCP_TOTLN,384,None,NUMBER,2025-03-21T00:00:00,2019,4
